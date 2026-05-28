@@ -1,0 +1,6 @@
+{
+  "name": "T-Browser",
+  "description": "A modern minimalist Android web browser with tabs, incognito mode, bookmark manager, history, desktop mode, and full-screen browsing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
